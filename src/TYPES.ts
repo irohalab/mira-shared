@@ -31,6 +31,7 @@ export const JOB_EXCHANGE = 'video_job'; // for video manager job
 export const DOWNLOAD_MESSAGE_EXCHANGE = 'download_message';
 export const VIDEO_MANAGER_EXCHANGE = 'video_manager';
 export const CORE_TASK_EXCHANGE = 'core_task';
+export const VIDEO_FILE_COMPLETE_EXCHANGE = 'video_file_complete';
 
 /**
  * Queues
@@ -40,6 +41,7 @@ export const DOWNLOAD_MESSAGE_QUEUE = 'download_message_queue';
 export const VIDEO_MANAGER_QUEUE = 'video_manager_queue';
 export const DOWNLOAD_TASK_QUEUE = 'download_task_queue';
 export const COMMAND_QUEUE = 'command_queue';
+export const VIDEO_FILE_COMPLETE_QUEUE = 'video_file_complete_queue';
 
 /**
  * Binding Keys
@@ -47,3 +49,4 @@ export const COMMAND_QUEUE = 'command_queue';
 export const VIDEO_MANAGER_GENERAL = 'general';
 export const DOWNLOAD_TASK = 'download_task';
 export const VIDEO_MANAGER_COMMAND = 'command';
+export const VIDEO_FILE_COMPLETE_ROUTING_KEY = 'video_file_complete';
