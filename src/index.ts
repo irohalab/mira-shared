@@ -25,6 +25,7 @@ export * from './domain/DownloadMQMessage';
 export * from './domain/VideoManagerMessage';
 export * from './domain/MQMessage';
 export * from './domain/RemoteFile';
+export * from './domain/VideoFileCompleteMessage';
 
 export * from './exceptions/TokenCheckException';
 export * from './exceptions/NotImplementException';
