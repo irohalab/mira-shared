@@ -28,4 +28,5 @@ export class VideoManagerMessage implements MQMessage {
     public videoId: string;
     public version = '3';
     public downloadTaskId: string;
+    public storageType: 'S3' | 'Filesystem';
 }
