@@ -14,8 +14,11 @@
  * limitations under the License.
  */
 
+import { OutputArtifactMeta } from './OutputArtifactMeta';
+
 export class RemoteFile {
     filename: string; // relative path
     fileUri: string;
     fileLocalPath: string;
+    artifactMeta?: OutputArtifactMeta;
 }

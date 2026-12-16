@@ -39,7 +39,8 @@ export class SentryImpl implements Sentry {
                 dsn: DSN,
                 release: `${appName}@v${version}`,
                 serverName,
-                maxValueLength: 3000
+                maxValueLength: 3000,
+
             });
         }
     }
